@@ -33,6 +33,11 @@ Supabase for `SUPABASE_URL`; requests use HTTPS.
 The `title_games` table should contain `id` (varchar), `game_name` (varchar),
 and `created_at` (timestamp with time zone). The server generates `id` as a
 ULID and sets `created_at` when inserting a game name.
+To register Space Invaders, run
+[`sql/seed-space-invaders-title-game.sql`](./sql/seed-space-invaders-title-game.sql)
+in the Supabase SQL Editor. Configure
+`VITE_SPACE_INVADERS_TITLE_GAME_ID=01M8V05DGDHAAXJHCTT7N5TAWE` in Pocket
+Arcade to use that seeded title game.
 Run the DDL in `sql/title-games-indexes.sql` in the Supabase SQL Editor to add
 the trigram search index and cursor-ordering index.
 Run `sql/20261028-1421-scores-title-game-id-index.sql` in the Supabase SQL Editor to add an
